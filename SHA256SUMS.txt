@@ -1,0 +1,4 @@
+9f46170616b5ae0d74a44388ef6f065c927b848fda16c51e3b12113502ec80b0  magnum-opus-router.mjs
+685b3482fd2d33ec351e988d97cda1d8b8f960d8764dfcc5545706887e651c68  magnum-opus-cli.mjs
+7745bbdadab161a25b83956826729114d5727b21cfeb2fec52f7ac81ef183a2b  magnum-opus-tui.mjs
+edcc8ef7055b6729a71ace310edbf73f516c426dd8dbb73f34da04882e5b86c0  magnum-opus-popup.mjs
